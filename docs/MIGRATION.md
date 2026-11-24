@@ -24,6 +24,13 @@ There are no local MCP servers, measurement collectors, submission routes, hooks
 - Claude host test results recorded in `review/claude-host-results.md`.
 
 
+## 0.2.0 (2026-11-24)
+
+- Skills updated for Analyst server contract 1.2.0 (deployed 2026-11-24, sigrank-app PR #461): seven tools, adding `get_platform_stats` and `get_historical_board`. Live defaults are now claimed Total / All-time; leaderboard pagination follows `next_cursor`.
+- Built by copying the OpenAI 0.2.0 five-skill package's `skills/` folder (uploaded to the OpenAI draft 2026-11-24T07:00Z) and then applying the Claude host changes. New: `token-research` and `personal-placement` skills; `field-benchmarks.md` and `july-reference-field.md` references.
+- Claude host changes: Claude chat/Cowork/Claude Code surfaces; beta reports use `surface="Other"`; public-codename lookup only (no `scripts/resolve-local-profile.mjs`, no local identity or log reading); Four Degrees linked to signalaf.com/wiki/four-degrees. In `personal-placement`, the Codex local-collector path is replaced with user-run tools and pasted aggregate counts, so the plugin itself never reads local telemetry.
+- Removed `review/mcp-tools-snapshot.json` (156 KB, 5-tool discovery capture from 0.1.x); it was stale and is not used by the plugin.
+
 ## 0.1.2 (2026-10-14)
 
 - Publisher name changed from "SignalAF" to "SigRank SignalAF Analyst" in `plugin.json` and `marketplace.json` (the directory's name check flagged "SignalAF" as close to an unrelated listing).

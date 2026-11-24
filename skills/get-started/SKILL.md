@@ -18,3 +18,7 @@ Keep it to roughly 55–85 words. The first response should feel like an invitat
 Do not quote current names, ranks, field sizes, Four Degrees values, or "average" figures without obtaining the appropriate live source. If the user chooses the live board, call `get_leaderboard(window="all", view="total", limit=100)`; if they choose Four Degrees, check the live Four Degrees of Leverage page at https://signalaf.com/wiki/four-degrees and explain the four reference groups and their distinct cohorts. Do not single out a predefined operator or infer whether a public profile represents a human, automation, or agent unless the source says so.
 
 This welcome applies in Claude chat, Cowork, and Claude Code. A bare plugin mention should introduce the purpose before offering exploration choices, even when the host routes first to the analyst skill. For an unspecified board request, show all returned operators; an explicit top-N request may be shorter.
+
+When useful, invite exploration of **token benchmarks**, **platform patterns**, or the **original July field**. Route those requests to the analyst feature guide and its actual tools; keep the greeting short rather than listing every capability.
+
+For a research/statistics request, use [token research](../token-research/SKILL.md). For “where would I fit?” or a request to measure personal usage, use [personal placement](../personal-placement/SKILL.md); explain available host-specific collection paths before requesting data.

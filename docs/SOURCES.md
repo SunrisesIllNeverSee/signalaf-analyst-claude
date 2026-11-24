@@ -5,7 +5,7 @@ Checked 2026-10-10. The exact source OpenAI archive and SHA256 are recorded in `
 | Information | Where to find it |
 | --- | --- |
 | Frozen Analyst instructions, welcome, support, eight teaching guides | This package’s `skills/`; provenance records match each file to OpenAI 0.1.31 |
-| Anonymous public tools | https://analyst.signalaf.com/api/plugins/sigrank/mcp; read-only discovery snapshot in `review/mcp-tools-snapshot.json` |
+| Anonymous public tools | https://analyst.signalaf.com/api/plugins/sigrank/mcp; seven tools, server contract 1.2.0 (discovery snapshot not bundled from 0.2.0) |
 | Website implementation and shared Analyst server | https://github.com/SunrisesIllNeverSee/sigrank-app |
 | Separate measurement/submission implementation | https://github.com/SunrisesIllNeverSee/sigrank-mcp; not connected by this package |
 | Current method and ten archetypes | https://signalaf.com/methodology, https://signalaf.com/metrics, https://signalaf.com/wiki#archetypes; prefer actual returned classifier version |

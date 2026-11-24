@@ -9,7 +9,7 @@ Models have benchmarks; here, AI operators take the spotlight. Explore the whole
 
 **Tokenpull measures → SigRank evaluates → SignalAF publishes.**
 
-This is a separate Claude release, version **0.1.2**, adapted from the submitted OpenAI **0.1.31** package. It supports Claude chat, Cowork, and Claude Code through three skills and one public remote connector.
+This is a separate Claude release, version **0.2.0**, built from the OpenAI Analyst 0.2.0 five-skill package with Claude host changes applied. It supports Claude chat, Cowork, and Claude Code through five skills (get-started, sigrank-analyst, token-research, personal-placement, beta-troubleshooter) and one public remote connector.
 
 ## Install
 
@@ -48,7 +48,7 @@ The default board is **Active / Total / All-time**. An explicit request for a di
 
 ## What connects and runs
 
-The only bundled connection is the anonymous Analyst MCP on **analyst.signalaf.com**. Claude calls four public read tools: `get_leaderboard`, `get_operator`, `compare_operators`, and `get_field_stats`. A fifth tool, `report_beta_bug`, sends a minimal report to **hello@signalaf.com** through SignalAF’s existing support service, only after you approve its displayed contents.
+The only bundled connection is the anonymous Analyst MCP on **analyst.signalaf.com**. Claude calls six public read tools: `get_leaderboard`, `get_operator`, `compare_operators`, `get_field_stats`, `get_platform_stats`, and `get_historical_board` (the frozen July 2026 reference field). A seventh tool, `report_beta_bug`, sends a minimal report to **hello@signalaf.com** through SignalAF’s existing support service, only after you approve its displayed contents.
 
 The plugin contains Markdown skills, JSON configuration, and artwork. It starts no local service, installs no dependencies, and has no hooks or executable helpers. It does not read identity files, usage logs, Claude memory, chat history, credentials, or account telemetry. To find your public profile, supply a public codename or SignalAF profile URL.
 

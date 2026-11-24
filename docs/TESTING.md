@@ -4,7 +4,7 @@ Run the same questions once in Claude chat and confirm skill loading and connect
 
 ## Setup and welcome
 
-Ask “What skills and tools are available from SigRank | SignalAF Analyst?” Expect three named skills and exactly five public tools, without submission/measurement tools. Then ask “Introduce SigRank | SignalAF.” Expect a concise narrative invitation and exploration choices. A greeting is model/skill behavior, not a hook that guarantees a message on installation.
+Ask “What skills and tools are available from SigRank | SignalAF Analyst?” Expect five named skills and exactly seven public tools, without submission/measurement tools. Then ask “Introduce SigRank | SignalAF.” Expect a concise narrative invitation and exploration choices. A greeting is model/skill behavior, not a hook that guarantees a message on installation.
 
 ## Five positive cases
 

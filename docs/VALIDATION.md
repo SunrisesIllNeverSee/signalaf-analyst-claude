@@ -1,5 +1,7 @@
 # Validation status — 2026-10-10
 
+> **0.2.0 (2026-11-24):** `claude plugin validate` passes with nothing to report. The 0.1.x results below are historical. Claude host behavior checks for the seven-tool skills are pending.
+
 Package checks passed: source archive unchanged, source/artwork hashes match, three skill frontmatters, eight reference guides, internal Markdown links, JSON parsing, safe archive layout and file limits. Five positive and three negative review cases are included.
 
 Live anonymous MCP checks passed: initialize, discovery of exactly five no-auth tools with titles, full all/total/100 board read, public operator read, comparison and field statistics. These were direct requests to the declared endpoint; they do not establish Claude model routing or skill behavior. No support report was sent.
