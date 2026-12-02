@@ -5,6 +5,7 @@ Checked 2026-10-10. The exact source OpenAI archive and SHA256 are recorded in `
 | Information | Where to find it |
 | --- | --- |
 | Frozen Analyst instructions, welcome, support, eight teaching guides | This package’s `skills/`; provenance records match each file to OpenAI 0.1.31 |
+| Contribution Exchange skill | https://signalaf.com/exchange/skill/SKILL.md (served file; refresh `skills/contribution-exchange/SKILL.md` from it, then re-apply the endpoint section and the MCP-only note on `authoritative_exchange_state_advanced`). Exchange MCP: https://signalaf.com/api/exchange/mcp |
 | Anonymous public tools | https://analyst.signalaf.com/api/plugins/sigrank/mcp; seven tools, server contract 1.2.0 (discovery snapshot not bundled from 0.2.0) |
 | Website implementation and shared Analyst server | https://github.com/SunrisesIllNeverSee/sigrank-app |
 | Separate measurement/submission implementation | https://github.com/SunrisesIllNeverSee/sigrank-mcp; not connected by this package |

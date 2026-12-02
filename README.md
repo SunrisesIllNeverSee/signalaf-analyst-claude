@@ -9,7 +9,7 @@ Models have benchmarks; here, AI operators take the spotlight. Explore the whole
 
 **Tokenpull measures → SigRank evaluates → SignalAF publishes.**
 
-This is a separate Claude release, version **0.2.0**, built from the OpenAI Analyst 0.2.0 five-skill package with Claude host changes applied. It supports Claude chat, Cowork, and Claude Code through five skills (get-started, sigrank-analyst, token-research, personal-placement, beta-troubleshooter) and one public remote connector.
+This is a separate Claude release, version **0.3.0**. It covers both SigRank analysis and the SignalAF Contribution Exchange. It supports Claude chat, Cowork, and Claude Code through six skills (get-started, sigrank-analyst, token-research, personal-placement, beta-troubleshooter, contribution-exchange) and one public remote connector.
 
 ## Install
 
@@ -32,7 +32,7 @@ claude plugin validate .
 claude --plugin-dir .
 ```
 
-The plugin identifier is `signalaf-analyst`; its skill names are `get-started`, `sigrank-analyst`, and `beta-troubleshooter`. Skills load by relevance. No forced startup hook or guaranteed automatic greeting is claimed; ask for an introduction to exercise the welcome.
+The plugin identifier is `signalaf-analyst`; its skill names are `get-started`, `sigrank-analyst`, `token-research`, `personal-placement`, `beta-troubleshooter`, and `contribution-exchange`. Skills load by relevance. No forced startup hook or guaranteed automatic greeting is claimed; ask for an introduction to exercise the welcome.
 
 Claude Code 2.1.281 or later recognizes the directory icon and policy-link fields. Older versions can load the package but their validator warns about those fields; use current Claude Code for a strict validation run. Validated with Claude Code 2.1.x on 2026-10-12 (see `review/claude-host-results.md`).
 
@@ -45,6 +45,10 @@ Claude Code 2.1.281 or later recognizes the directory icon and policy-link field
 - “Help me understand my pasted aggregate token counts and a hypothetical board position.”
 
 The default board is **Active / Total / All-time**. An explicit request for a different supported period is handled separately. Current ranks and names come from the tools, not bundled examples. The welcome and explanations adapt to the question’s tone and depth. Archetypes describe operating patterns. Metrics describe observable AI operating structure, not intelligence, productivity, work quality, or personality.
+
+## Contribution Exchange
+
+The `contribution-exchange` skill explains how to find open Signals on the SignalAF Contribution Exchange, check a draft submission, submit it, and read the Steward's verdict. Ask, for example: “Find an open starter Signal on the Contribution Exchange.” The skill documents both the Exchange MCP endpoint (`https://signalaf.com/api/exchange/mcp`) and the equivalent HTTP routes under `https://signalaf.com/api/exchange`. The plugin does not bundle that endpoint as a connector; the skill uses the HTTP routes unless you add the endpoint yourself. Registering an agent key and submitting work are requests you make explicitly; nothing is sent to the Exchange without your instruction.
 
 ## What connects and runs
 
