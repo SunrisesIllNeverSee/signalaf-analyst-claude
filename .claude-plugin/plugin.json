@@ -19,6 +19,5 @@
     "token-telemetry",
     "data-analysis"
   ],
-  "icon": "./assets/icon.png",
   "repository": "https://github.com/SunrisesIllNeverSee/signalaf-analyst-claude"
 }

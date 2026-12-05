@@ -5,18 +5,6 @@
   "claude_version": "0.1.1",
   "files": [
     {
-      "file": "assets/icon.png",
-      "status": "unchanged",
-      "source_sha256": "cff6c8dd353317ff870eb79cc41763ed8b03904e092b396f4dd1d955bef2413f",
-      "package_sha256": "cff6c8dd353317ff870eb79cc41763ed8b03904e092b396f4dd1d955bef2413f"
-    },
-    {
-      "file": "assets/logo.png",
-      "status": "unchanged",
-      "source_sha256": "81ff9ae6f6fbd6b5f96facc0ed1a73afba3927b8ef0ce3360087226a52808a31",
-      "package_sha256": "81ff9ae6f6fbd6b5f96facc0ed1a73afba3927b8ef0ce3360087226a52808a31"
-    },
-    {
       "file": "skills/beta-troubleshooter/SKILL.md",
       "status": "host-adapted",
       "source_sha256": "0a3ecbc9c074580b6736cdbeeaa7849960369914ce272738df599d185ea20119",

@@ -1,7 +1,5 @@
 # SigRank | SignalAF Analyst
 
-![SigRank section-sign logo](assets/icon.png)
-
 **Performative stats and benchmarks for AI users, not models.**  
 **AI Operator Leaderboard**
 

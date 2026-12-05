@@ -19,7 +19,7 @@
   "reviewer_access": "No test credentials are needed for this anonymous public service. Connect the fixed MCP URL with No sign in and use the public board. Explain this in the reviewer access field rather than inventing credentials.",
   "suggested_slug": "signalaf-analyst",
   "slug_status": "Availability not checked; becomes permanent after publication",
-  "release_notes": "First Claude package, adapted from the submitted OpenAI 0.1.31 Analyst. Retains the three skills, current methodology references, artwork and five public tools. Uses Claude HTTP MCP configuration and explicit public-codename lookup. Claude beta reports use surface=Other under the existing server contract.",
+  "release_notes": "First Claude package, adapted from the submitted OpenAI 0.1.31 Analyst. Retains the five skills, current methodology references and five public tools. The bundled artwork was removed in 0.2.5 to clear the directory image scan. Uses Claude HTTP MCP configuration and explicit public-codename lookup. Claude beta reports use surface=Other under the existing server contract.",
   "existing_recording_url": "https://youtu.be/oCHC3dHgWAo",
   "recording_scope": "OpenAI walkthrough; does not prove execution in Claude"
 }
