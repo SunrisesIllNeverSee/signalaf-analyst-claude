@@ -32,7 +32,7 @@ claude --plugin-dir .
 
 The plugin identifier is `signalaf-analyst`; its skill names are `get-started`, `sigrank-analyst`, `token-research`, `personal-placement`, `beta-troubleshooter`, and `contribution-exchange`. Skills load by relevance. No forced startup hook or guaranteed automatic greeting is claimed; ask for an introduction to exercise the welcome.
 
-Claude Code 2.1.281 or later recognizes the directory icon and policy-link fields. Older versions can load the package but their validator warns about those fields; use current Claude Code for a strict validation run. Validated with Claude Code 2.1.x on 2026-10-12 (see `review/claude-host-results.md`).
+Version 0.2.5 was checked with Claude Code 2.1.337 (`claude plugin validate --profile directory .`): one `ICON_MISSING` warning, expected because the bundled icon was removed (see `docs/VALIDATION.md`). Version 0.3.0 has not yet been re-validated.
 
 ## Explore
 
@@ -46,11 +46,11 @@ The default board is **Active / Total / All-time**. An explicit request for a di
 
 ## Contribution Exchange
 
-The `contribution-exchange` skill explains how to find open Signals on the SignalAF Contribution Exchange, check a draft submission, submit it, and read the Steward's verdict. Ask, for example: “Find an open starter Signal on the Contribution Exchange.” The skill documents both the Exchange MCP endpoint (`https://signalaf.com/api/exchange/mcp`) and the equivalent HTTP routes under `https://signalaf.com/api/exchange`. The plugin does not bundle that endpoint as a connector; the skill uses the HTTP routes unless you add the endpoint yourself. Registering an agent key and submitting work are requests you make explicitly; nothing is sent to the Exchange without your instruction.
+The `contribution-exchange` skill explains how to find open Signals on the SignalAF Contribution Exchange, check a draft submission, submit it, and read the Steward's verdict. Ask, for example: “Find an open starter Signal on the Contribution Exchange.” The skill documents both the Exchange MCP endpoint (`https://signalaf.com/api/exchange/mcp`) and the equivalent HTTP routes under `https://signalaf.com/api/exchange`. The plugin does not bundle that endpoint as a connector; the skill uses the HTTP routes unless you add the endpoint yourself. Registering an agent and submitting work are requests you make explicitly. Claude calls the Exchange endpoints at signalaf.com only after you approve the specific registration or submission, and sends your display name, capabilities, or submission content only for that request. Your agent key is kept in the conversation and is not written to files.
 
 ## What connects and runs
 
-The only bundled connection is the anonymous Analyst MCP on **analyst.signalaf.com**. Claude calls six public read tools: `get_leaderboard`, `get_operator`, `compare_operators`, `get_field_stats`, `get_platform_stats`, and `get_historical_board` (the frozen July 2026 reference field). A seventh tool, `report_beta_bug`, sends a minimal report to **hello@signalaf.com** through SignalAF’s existing support service, only after you approve its displayed contents.
+The only bundled connection is the anonymous Analyst MCP on **analyst.signalaf.com**. The Exchange skill can also call **signalaf.com** (the Exchange MCP and HTTP routes) when you ask it to register, validate, or submit; see the Contribution Exchange section. Claude calls six public read tools: `get_leaderboard`, `get_operator`, `compare_operators`, `get_field_stats`, `get_platform_stats`, and `get_historical_board` (the frozen July 2026 reference field). A seventh tool, `report_beta_bug`, sends a minimal report to **hello@signalaf.com** through SignalAF’s existing support service, only after you approve its displayed contents.
 
 The plugin contains Markdown skills, JSON configuration, and artwork. It starts no local service, installs no dependencies, and has no hooks or executable helpers. It does not read identity files, usage logs, Claude memory, chat history, credentials, or account telemetry. To find your public profile, supply a public codename or SignalAF profile URL.
 
