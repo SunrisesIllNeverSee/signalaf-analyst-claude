@@ -7,7 +7,7 @@ Models have benchmarks; here, AI operators take the spotlight. Explore the whole
 
 **Tokenpull measures → SigRank evaluates → SignalAF publishes.**
 
-This is a separate Claude release, version **0.3.0**. It covers both SigRank analysis and the SignalAF Contribution Exchange. It supports Claude chat, Cowork, and Claude Code through six skills (get-started, sigrank-analyst, token-research, personal-placement, beta-troubleshooter, contribution-exchange) and one public remote connector.
+This is a separate Claude release, version **2.5.0**. It covers both SigRank analysis and the SignalAF Contribution Exchange. It supports Claude chat, Cowork, and Claude Code through six skills (get-started, sigrank-analyst, token-research, personal-placement, beta-troubleshooter, contribution-exchange) and one public remote connector.
 
 ## Install
 
@@ -32,7 +32,7 @@ claude --plugin-dir .
 
 The plugin identifier is `signalaf-analyst`; its skill names are `get-started`, `sigrank-analyst`, `token-research`, `personal-placement`, `beta-troubleshooter`, and `contribution-exchange`. Skills load by relevance. No forced startup hook or guaranteed automatic greeting is claimed; ask for an introduction to exercise the welcome.
 
-Version 0.2.5 was checked with Claude Code 2.1.337 (`claude plugin validate --profile directory .`): one `ICON_MISSING` warning, expected because the bundled icon was removed (see `docs/VALIDATION.md`). Version 0.3.0 has not yet been re-validated.
+Version 0.2.5 was checked with Claude Code 2.1.337 (`claude plugin validate --profile directory .`): one `ICON_MISSING` warning, expected because the bundled icon was removed (see `docs/VALIDATION.md`). Version 2.5.0, which adds the Exchange skill, has not yet been re-validated.
 
 ## Explore
 
