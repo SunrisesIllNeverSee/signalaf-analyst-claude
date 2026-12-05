@@ -32,7 +32,7 @@ claude --plugin-dir .
 
 The plugin identifier is `signalaf-analyst`; its skill names are `get-started`, `sigrank-analyst`, and `beta-troubleshooter`. Skills load by relevance. No forced startup hook or guaranteed automatic greeting is claimed; ask for an introduction to exercise the welcome.
 
-Claude Code 2.1.281 or later recognizes the directory icon and policy-link fields. Older versions can load the package but their validator warns about those fields; use current Claude Code for a strict validation run. Validated with Claude Code 2.1.x on 2026-10-12 (see `review/claude-host-results.md`).
+Claude Code 2.1.281 or later recognizes the directory policy-link field. Version 0.2.5 was checked with Claude Code 2.1.337 using `claude plugin validate --profile directory .`: it passes with one `ICON_MISSING` warning, expected because the bundled icon was removed (see `docs/VALIDATION.md`). Earlier results are in `review/claude-host-results.md`.
 
 ## Explore
 
