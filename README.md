@@ -1,7 +1,5 @@
 # SigRank | SignalAF Analyst
 
-![SigRank section-sign logo](assets/icon.png)
-
 **Performative stats and benchmarks for AI users, not models.**  
 **AI Operator Leaderboard**
 
@@ -9,7 +7,7 @@ Models have benchmarks; here, AI operators take the spotlight. Explore the whole
 
 **Tokenpull measures → SigRank evaluates → SignalAF publishes.**
 
-This is a separate Claude release, version **0.2.0**, built from the OpenAI Analyst 0.2.0 five-skill package with Claude host changes applied. It supports Claude chat, Cowork, and Claude Code through five skills (get-started, sigrank-analyst, token-research, personal-placement, beta-troubleshooter) and one public remote connector.
+This is a separate Claude release, version **0.2.5**, built from the OpenAI Analyst 0.2.0 five-skill package with Claude host changes applied. It supports Claude chat, Cowork, and Claude Code through five skills (get-started, sigrank-analyst, token-research, personal-placement, beta-troubleshooter) and one public remote connector.
 
 ## Install
 

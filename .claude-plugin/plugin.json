@@ -1,7 +1,7 @@
 {
   "name": "signalaf-analyst",
   "displayName": "SigRank | SignalAF Analyst",
-  "version": "0.2.0",
+  "version": "0.2.5",
   "description": "Performative stats and benchmarks for AI users, not models. Explore SignalAF’s AI Operator Leaderboard, understand token-flow metrics and archetypes, and compare public operators in Claude.",
   "author": {
     "name": "SigRank SignalAF Analyst",
@@ -19,6 +19,5 @@
     "token-telemetry",
     "data-analysis"
   ],
-  "icon": "./assets/icon.png",
   "repository": "https://github.com/SunrisesIllNeverSee/signalaf-analyst-claude"
 }
