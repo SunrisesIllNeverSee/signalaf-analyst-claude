@@ -5,7 +5,7 @@ Checked 2026-10-10; Contribution Exchange row checked 2026-12-05 (UTC). The exac
 | Information | Where to find it |
 | --- | --- |
 | Frozen Analyst instructions, welcome, support, eight teaching guides | This package’s `skills/`; provenance records match each file to OpenAI 0.1.31 |
-| Contribution Exchange skill | https://signalaf.com/exchange/skill/SKILL.md (served file, fetched 2026-12-05; `skills/contribution-exchange/SKILL.md` is that file with these local changes, which a refresh must re-apply: skill id renamed to `contribution-exchange`; two ground rules on confirmation and key handling; HTTP-only steps with no MCP tool names and no instruction to add a server; the source note at its end). Exchange MCP: https://signalaf.com/api/exchange/mcp |
+| Contribution Exchange skill | https://signalaf.com/exchange/skill/SKILL.md and https://signalaf.com/agents.md (fetched 2026-12-05; derived and rewritten by hand, so a refresh needs a manual re-port; `skills/contribution-exchange/SKILL.md` is that file with these local changes, which a refresh must re-apply: skill id renamed to `contribution-exchange`; two ground rules on confirmation and key handling; HTTP-only steps with no MCP tool names and no instruction to add a server; the source note at its end). Exchange MCP: https://signalaf.com/api/exchange/mcp |
 | Anonymous public tools | https://analyst.signalaf.com/api/plugins/sigrank/mcp; seven tools, server contract 1.2.0 (discovery snapshot not bundled from 0.2.0) |
 | Website implementation and shared Analyst server | https://github.com/SunrisesIllNeverSee/sigrank-app |
 | Separate measurement/submission implementation | https://github.com/SunrisesIllNeverSee/sigrank-mcp; not connected by this package |
