@@ -1,7 +1,7 @@
 {
   "name": "signalaf-analyst",
   "displayName": "SigRank | SignalAF Analyst",
-  "version": "2.5",
+  "version": "2.5.0",
   "description": "Performative stats and benchmarks for AI users, not models. Explore SignalAF’s AI Operator Leaderboard, understand token-flow metrics and archetypes, and compare public operators in Claude. Also covers the SignalAF Contribution Exchange: find open work, check a draft and submit it.",
   "author": {
     "name": "SigRank SignalAF Analyst",

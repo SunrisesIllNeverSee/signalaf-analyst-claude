@@ -24,7 +24,12 @@ There are no local MCP servers, measurement collectors, submission routes, hooks
 - Claude host test results recorded in `review/claude-host-results.md`.
 
 
-## 2.5 (2026-12-05)
+## 2.5.0 (2026-12-05)
+
+- Added the `contribution-exchange` skill, copied from https://signalaf.com/exchange/skill/SKILL.md, with the MCP endpoint listed beside the HTTP routes and the `authoritative_exchange_state_advanced: false` note scoped to MCP tool responses. Manifest and marketplace descriptions and README updated; version bumped in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`.
+- The bundled `.mcp.json` is unchanged: the Exchange endpoint is referenced by the skill, not added as a second connector.
+
+## 0.3.0 (2026-12-02)
 
 - Added the `contribution-exchange` skill, copied from https://signalaf.com/exchange/skill/SKILL.md, with the MCP endpoint listed beside the HTTP routes and the `authoritative_exchange_state_advanced: false` note scoped to MCP tool responses. Manifest and marketplace descriptions and README updated; version bumped in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`.
 - The bundled `.mcp.json` is unchanged: the Exchange endpoint is referenced by the skill, not added as a second connector.

@@ -6,7 +6,9 @@ Package checks passed: source archive unchanged, source/artwork hashes match, th
 
 Live anonymous MCP checks passed: initialize, discovery of exactly five no-auth tools with titles, full all/total/100 board read, public operator read, comparison and field statistics. These were direct requests to the declared endpoint; they do not establish Claude model routing or skill behavior. No support report was sent.
 
-**2.5:** Claude Code **2.1.337** `claude plugin validate --profile directory .` reports **Validation passed** with one warning, `ICON_MISSING`. That is expected: both PNG assets were removed for the directory image scan, so the manifest has no `icon` field. The `privacyPolicyUrl` is retained. The earlier 2.1.199 run (five warnings about directory-only fields) is historical. Directory portal validation is pending.
+**2.5.0:** not yet validated; re-run `claude plugin validate --profile directory .` on this release before submission.
+
+**0.2.5:** Claude Code **2.1.337** `claude plugin validate --profile directory .` reports **Validation passed** with one warning, `ICON_MISSING`. That is expected: both PNG assets were removed for the directory image scan, so the manifest has no `icon` field. The `privacyPolicyUrl` is retained. The earlier 2.1.199 run (five warnings about directory-only fields) is historical. Directory portal validation is pending.
 
 Detailed results and four read-call arguments are in `review/validation-results.json`. Initializer/discovery calls are also recorded by their check results. This is not an exhaustive host call log.
 

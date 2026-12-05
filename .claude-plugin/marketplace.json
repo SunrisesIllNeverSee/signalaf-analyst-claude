@@ -10,7 +10,7 @@
       "name": "signalaf-analyst",
       "source": "./",
       "description": "Performative stats and benchmarks for AI users, not models. Explore SignalAF’s AI Operator Leaderboard, understand token-flow metrics and archetypes, and compare public operators in Claude. Also covers the SignalAF Contribution Exchange: find open work, check a draft and submit it.",
-      "version": "2.5"
+      "version": "2.5.0"
     }
   ],
   "description": "SignalAF plugins for Claude: explore the public SigRank AI Operator Leaderboard and contribute to the Contribution Exchange."
