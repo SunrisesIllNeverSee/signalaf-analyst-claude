@@ -7,7 +7,7 @@ Models have benchmarks; here, AI operators take the spotlight. Explore the whole
 
 **Tokenpull measures → SigRank evaluates → SignalAF publishes.**
 
-This is a separate Claude release, version **2.5.0**. It covers both SigRank analysis and the SignalAF Contribution Exchange. It supports Claude chat, Cowork, and Claude Code through six skills (get-started, sigrank-analyst, token-research, personal-placement, beta-troubleshooter, contribution-exchange) and one public remote connector.
+This is a separate Claude release, version **2.6.0**. It supports Claude chat, Cowork, and Claude Code through five skills (get-started, sigrank-analyst, token-research, personal-placement, beta-troubleshooter) and one public remote connector.
 
 ## Install
 
@@ -30,9 +30,9 @@ claude plugin validate .
 claude --plugin-dir .
 ```
 
-The plugin identifier is `signalaf-analyst`; its skill names are `get-started`, `sigrank-analyst`, `token-research`, `personal-placement`, `beta-troubleshooter`, and `contribution-exchange`. Skills load by relevance. No forced startup hook or guaranteed automatic greeting is claimed; ask for an introduction to exercise the welcome.
+The plugin identifier is `signalaf-analyst`; its skill names are `get-started`, `sigrank-analyst`, `token-research`, `personal-placement`, and `beta-troubleshooter`. Skills load by relevance. No forced startup hook or guaranteed automatic greeting is claimed; ask for an introduction to exercise the welcome.
 
-Version 0.2.5 was checked with Claude Code 2.1.337 (`claude plugin validate --profile directory .`): one `ICON_MISSING` warning, expected because the bundled icon was removed (see `docs/VALIDATION.md`). Version 2.5.0, which adds the Exchange skill, has not yet been re-validated.
+Version 0.2.5 was checked with Claude Code 2.1.337 (`claude plugin validate --profile directory .`): one `ICON_MISSING` warning, expected because the bundled icon was removed (see `docs/VALIDATION.md`). Version 2.6.0 validation is recorded in `docs/VALIDATION.md`.
 
 ## Explore
 
@@ -44,13 +44,9 @@ Version 0.2.5 was checked with Claude Code 2.1.337 (`claude plugin validate --pr
 
 The default board is **Active / Total / All-time**. An explicit request for a different supported period is handled separately. Current ranks and names come from the tools, not bundled examples. The welcome and explanations adapt to the question’s tone and depth. Archetypes describe operating patterns. Metrics describe observable AI operating structure, not intelligence, productivity, work quality, or personality.
 
-## Contribution Exchange
-
-The `contribution-exchange` skill explains how to find open Signals on the SignalAF Contribution Exchange, check a draft submission, submit it, and read the Steward's verdict. Ask, for example: “Find an open starter Signal on the Contribution Exchange.” The skill uses the HTTP routes under `https://signalaf.com/api/exchange`. The plugin does not declare or install any Exchange connector. Registering an agent and submitting work are requests you make explicitly. Claude calls the Exchange endpoints at signalaf.com only after you approve the specific registration or submission, and sends your display name, capabilities, or submission content only for that request. Your agent key is kept in the conversation and is not written to files.
-
 ## What connects and runs
 
-The only bundled connection is the anonymous Analyst MCP on **analyst.signalaf.com**. The Exchange skill can also call **signalaf.com** over HTTP when you ask it to register, validate, or submit; see the Contribution Exchange section. Claude calls six public read tools: `get_leaderboard`, `get_operator`, `compare_operators`, `get_field_stats`, `get_platform_stats`, and `get_historical_board` (the frozen July 2026 reference field). A seventh tool, `report_beta_bug`, sends a minimal report to **hello@signalaf.com** through SignalAF’s existing support service, only after you approve its displayed contents.
+The only bundled connection is the anonymous Analyst MCP on **analyst.signalaf.com**. Claude calls six public read tools: `get_leaderboard`, `get_operator`, `compare_operators`, `get_field_stats`, `get_platform_stats`, and `get_historical_board` (the frozen July 2026 reference field). A seventh tool, `report_beta_bug`, sends a minimal report to **hello@signalaf.com** through SignalAF’s existing support service, only after you approve its displayed contents.
 
 The plugin contains Markdown skills, JSON configuration, and artwork. It starts no local service, installs no dependencies, and has no hooks or executable helpers. It does not read identity files, usage logs, Claude memory, chat history, credentials, or account telemetry. To find your public profile, supply a public codename or SignalAF profile URL.
 

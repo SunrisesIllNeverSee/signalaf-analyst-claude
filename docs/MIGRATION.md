@@ -24,6 +24,11 @@ There are no local MCP servers, measurement collectors, submission routes, hooks
 - Claude host test results recorded in `review/claude-host-results.md`.
 
 
+## 2.6.0 (2026-12-14)
+
+- Removed the `contribution-exchange` skill and every Exchange reference from the manifest, marketplace, README, sources and listing notes. The directory's automated policy check refused 2.5.0; the Exchange skill was the only part that registered an agent key, posted data to signalaf.com, or pointed Claude to instructions served from signalaf.com. The Exchange is a separate product and belongs in its own listing.
+- No change to the remaining five skills or `.mcp.json`.
+
 ## 2.5.0 (2026-12-05)
 
 - Added the `contribution-exchange` skill, copied from https://signalaf.com/exchange/skill/SKILL.md, with the MCP endpoint listed beside the HTTP routes and the `authoritative_exchange_state_advanced: false` note scoped to MCP tool responses. Manifest and marketplace descriptions and README updated; version bumped in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`.
