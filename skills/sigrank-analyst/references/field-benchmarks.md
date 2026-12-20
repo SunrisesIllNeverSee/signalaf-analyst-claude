@@ -20,7 +20,7 @@ For all operators, request limit=100 and follow next_cursor until null if total_
 
 ## Platform comparisons
 
-Use get_platform_stats rather than downloading and averaging leaderboard pages. It returns per-platform distributions, population_size, snapshot dates, common_period and periods_aligned. Top-level record_count counts operator-platform records; unique_operator_count and overlapping_operators disclose overlap. Never add group populations and call that unique people. Use each metric's n, not an unweighted average of group means. Compare common_period and the overall periods_aligned flag before describing equal-duration differences. A median of cumulative snapshots is not a standardized daily platform benchmark or causal platform effect. Explain small sample sizes proportionately.
+Use get_platform_stats rather than fetching and averaging leaderboard pages. It returns per-platform distributions, population_size, snapshot dates, common_period and periods_aligned. Top-level record_count counts operator-platform records; unique_operator_count and overlapping_operators disclose overlap. Never add group populations and call that unique people. Use each metric's n, not an unweighted average of group means. Compare common_period and the overall periods_aligned flag before describing equal-duration differences. A median of cumulative snapshots is not a standardized daily platform benchmark or causal platform effect. Explain small sample sizes proportionately.
 
 ## Frozen July archive
 
