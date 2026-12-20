@@ -11,9 +11,9 @@ Use when someone asks to measure or inspect their own token use, understand thei
 
 First determine platform, desired period and whether an existing public profile or measured export is available. If the user has a public SignalAF codename or profile URL, fetch it with get_operator if that answers the request. This Claude package has no local identity resolver.
 
-In Claude chat, Cowork and Claude Code, explain that the plugin cannot directly inspect a device, other conversations, Claude memory or account-wide usage. Guide the user to their provider's usage export or existing Tokenpull aggregate output. Request only the relevant aggregate counts and coverage metadata; do not request full session logs, prompts, transcripts, credentials or identity files. A screenshot/export must be inspected for unrelated private fields before using it.
+In Claude chat, Cowork and Claude Code, explain that the plugin cannot directly inspect a device, other conversations, Claude memory or account-wide usage. Guide the user to their provider's usage export or existing Tokenpull aggregate output. Request only the relevant aggregate counts and coverage metadata; do not request full session logs, prompts, transcripts, private account details or identity files. A screenshot/export must be inspected for unrelated private fields before using it.
 
-In Claude Code, the plugin does not run a collector or read local logs, identity files or keys. If the user already runs Tokenpull or another documented local tool, they can run it themselves and paste the aggregate counts. Do not guess an executable, search a home directory, install software, enroll, sign, upload, or publish as an incidental step. The isolated Analyst MCP is never a telemetry-upload destination.
+In Claude Code, the plugin does not run a collector or read local logs, identity files or keys. If the user already runs Tokenpull or another documented local tool, they can run it themselves and paste the aggregate counts. Do not guess an executable, search a home directory, add software, enroll, sign, upload, or publish as an incidental step. The isolated Analyst MCP is never a telemetry-upload destination.
 
 ## Validate before comparing
 
