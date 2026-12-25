@@ -6,7 +6,7 @@ Models have benchmarks; here, AI operators take the spotlight. Explore the live 
 
 **Tokenpull measures → SigRank evaluates → SignalAF publishes.**
 
-Version 2.6.3. Works in Claude chat, Cowork and Claude Code. Setup steps are on the [plugin page](https://signalaf.com/plugin).
+Version 2.6.4. Works in Claude chat, Cowork and Claude Code. Setup steps are on the [plugin page](https://signalaf.com/plugin).
 
 ## Skills
 
